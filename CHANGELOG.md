@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Requires `robot_lab` 0.6.3 or newer (adds the `RobotLab::Delegate` tool and binds each tool in a robot's `local_tools` to that robot on every run).
+
 ### Security
 
 - **`ROBOT_LAB_SANDBOX__ENABLED=true` now enables confinement.** `Sandbox.enabled?` compared the config value to `true`, so the String an environment variable delivers left scripts unconfined. It now accepts `true`/`1`/`yes`/`on` and `false`/`0`/`no`/`off`/empty; any other value turns confinement **on**.
